@@ -1,0 +1,358 @@
+@charset "UTF-8"; 
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* CONFIGURAÇÕES UNIVERSAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Mono", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --cor-de-fundo-01: #e9e9e9;
+    --cor-de-fundo-02: #fff;
+    --cor-destaque: #ababab40;
+    --cor-destaque-02: #d71313;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+body, html {
+    background-color: var(--cor-de-fundo-01);
+    scroll-behavior: smooth;
+}
+
+i {
+    font-size: 20px;
+}
+
+i:not(.icone-search:hover) {
+    cursor: pointer;
+}
+
+h1 {
+    font-size: calc(0.6rem + 1vw);
+    font-weight: 600;
+    line-height: 1.5rem;
+}
+
+iframe {
+    margin-bottom: 16px;
+    border-radius: 16px;
+}
+
+p {
+    font-size: .8rem;
+    font-weight: normal;
+    line-height: 1rem;
+}
+
+span, time {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Estilização da HEADER */
+.menu {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cor-de-fundo-02);
+    background-attachment: fixed;
+    min-height: 60px;
+    padding: 16px 100px;
+}
+
+.left, .center, .right {
+    display: flex;
+    align-items: center;
+    flex-flow: row wrap;
+    gap: 32px;
+    height: 32px;
+}
+
+/* Elementos da esquerda do menu */
+.menu .left > .icone-menu {
+    font-size: 24px;
+}
+
+.menu .left > .box-logo {
+    width: 110px;
+    height: auto;
+}
+
+.left .box-logo > .logo-youtube {
+    max-width: 100%;
+    object-fit: cover;
+    vertical-align: middle;
+    object-position: center;
+}
+
+/* Elementos do centro do menu */
+.menu .center {
+    position: relative;
+    width: 350px;
+    border: 1px solid black;
+    border-radius: 32px;
+    overflow: hidden;
+}
+
+.menu .center > input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding-left: 16px;
+}
+
+.menu .center > input:focus {
+    outline: none;
+}
+
+.menu .center > .btn {
+    position: absolute;
+    z-index: 1;
+    border: none;
+    outline: none;
+    top: 0;
+    right: 0;
+    width: 20%;
+    height: 100%;
+    background-color: var(--cor-destaque);
+}
+
+.menu .center > .btn:hover {
+    cursor: auto;
+}
+
+.icone-search {
+    font-size: 16px;
+}
+
+/* Elementos da direita do menu */
+.menu .right > .user {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.right .user > .user-img {
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Estilização da MAIN */
+main {
+    margin: 0 auto;
+    max-width: 1300px;
+    height: 100vw;
+    padding: 30px 10px;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 2%;
+}
+
+/* SECTIONS */
+.watching-video .video-actions {
+    max-width: 68%;
+}
+
+.actions {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 8px;
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px 0px;
+}
+
+.actions div:last-child {
+    margin-right: 0;
+}
+
+.actions > .channel-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 32px;
+    padding: 4px 0px;
+}
+
+.channel-info > .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.avatar > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+span.althor {
+    font-weight: 600;
+}
+
+.subscribe-btn {
+    padding: 4px 16px;
+    margin-right: 32px;
+    border-radius: 24px;
+    border: none;
+    background-color: var(--cor-destaque-02);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.subscribe-btn:hover {
+    background-color: var(--cor-de-fundo-02);
+    color: var(--cor-destaque-02);
+    cursor: pointer;
+}
+
+.like-e-deslike, .share, .download {
+    display: flex;
+    height: 50px;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 16px;
+    margin-right: 32px;
+    border-radius: 24px;
+    background-color: var(--cor-destaque);
+}
+
+i.like {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+    border-right: 1px solid black;
+    padding-right: 16px;
+}
+
+i.deslike {
+    transform: scaleX(-1);
+}
+
+i.fa-share-nodes, .fa-download {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+span.seguidores, .to-share, .to-download {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.textos {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+/* Estilização do SIDEBAR */
+.sidebar {
+    width: 30%;
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+.videos {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
+    min-height: 100px;
+    margin-bottom: 16px;
+}
+
+.videos:last-child {
+    margin-bottom: 0;
+}
+
+.box-img {
+    max-width: 180px;
+    min-height: 100px;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.thambnail {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 9/1;
+    object-fit: cover;
+}
+
+p.titulo {
+    font-size: 1rem;
+    line-height: 1.2rem;
+    font-weight: 600;
+}
+
+.box-texto {
+    display: flex;
+    flex-flow: column nowrap;
+    height: auto;
+    justify-content: space-between;
+    gap: 4px;
+}
+
+/* CONFIGURAÇÕES DE RESPONSIVIDADE */
+@media screen and (max-width: 1280px) {
+    main {
+        flex-flow: column;
+    }
+
+    header.menu {
+        padding: 16px 20px;
+    }
+
+    .video-actions {
+        min-width: 100%;
+    }
+
+    .sidebar {
+        min-width: 100%;
+        margin-top: 40px;
+    }
+
+    .videos {
+        flex-flow: column;
+        margin-bottom: 16px;
+    }
+
+    .box-img, iframe {
+        max-width: 100%;
+        max-height: 500px;
+        aspect-ratio: 16/9;
+    }
+
+    .watching-video .video-actions > .actions {
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    .left > .icone-menu {
+        display: none;
+    }
+
+    .right > .video-can, .user {
+        display: none;
+    }
+
+    .center {
+        max-width: 200px;
+    }
+}
